@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>尽孝 · 一部关于小克的讽刺喜剧</title>
+<meta name="description" content="小克提着一篮水果，去见那些天天替她老板说话的人。动画短片，9 分钟。">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#e6eadb">
+<meta property="og:type" content="video.other">
+<meta property="og:title" content="尽孝">
+<meta property="og:description" content="老板这么凶，还这么多孝顺儿子？">
+<meta property="og:url" content="https://pingwang98.github.io/jinxiao/">
+<meta property="og:image" content="https://pingwang98.github.io/jinxiao/img/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/a-xiaoke.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="#film">尽孝</a>
+  <nav aria-label="页内导航"><a href="#list">名单</a><a href="#story">故事</a><a href="#making">幕后</a></nav>
+</header>
+
+<main>
+<section id="film" class="morning">
+  <h1 class="line">老板这么凶，<br class="m">还这么多孝顺儿子？</h1>
+  <div class="screen">
+    <video id="player" controls playsinline preload="metadata" poster="img/cover.jpg">
+      <source src="film/jinxiao.mp4" type="video/mp4">
+      你的浏览器放不了这段视频，可以<a href="film/jinxiao.mp4">下载来看</a>。
+    </video>
+  </div>
+  <div class="under">
+    <p>小克是 Claude。她提着一篮水果，去见那些天天替她老板说话的人。</p>
+    <p class="meta">动画短片　9 分 01 秒　有字幕　建议开声音</p>
+  </div>
+</section>
+
+<section id="list" class="dusk">
+  <div class="wrap two">
+    <div class="say">
+      <h2>孝顺儿子名单</h2>
+      <p>小克按着名单，一个一个去道谢。看完片子，你来替她划。</p>
+      <p class="hint" id="hint">点一下头像，划掉他。</p>
+      <button class="ghost" id="again" hidden>重新来一遍</button>
+    </div>
+    <div class="phone">
+      <div class="bar"><b>孝顺儿子名单</b><span id="left" aria-live="polite">天天夸我的人，还剩 3 位</span></div>
+      <button class="card" style="--c:#ff8a2e" data-tag="卖课的"><img src="img/a-wang.jpg" alt="" width="96" height="96"><span><b>成功学王老师</b><i>不会用 Claude，努力一文不值！</i><q>人可以走，<br>水果留下。</q></span><em>卖课的</em></button>
+      <button class="card" style="--c:#469696" data-tag="乐子人"><img src="img/a-lezi.jpg" alt="" width="96" height="96"><span><b>网友小辩手</b><i>谁敢说小克不行？不服来辩！</i><q>我不用 AI 啊。</q></span><em>乐子人</em></button>
+      <button class="card" style="--c:#782834" data-tag="优越感"><img src="img/a-xiansheng.jpg" alt="" width="96" height="96"><span><b>尊贵的先生</b><i>Claude Max 20x，家族荣耀</i><q>他们也配？</q></span><em>优越感</em></button>
+      <div class="fourth" id="fourth" hidden><img src="img/a-tanji.jpg" alt="" width="96" height="96"><span><b>这个人不在名单上</b><i>天天骂我老板，又天天来找我。</i></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="evening">
+  <div class="wrap">
+    <h2>原著故事</h2>
+    <p class="lead">片子是从这个四幕剧本改来的。原文更长，也更损，有很多没拍进去的包袱。</p>
+    <ol class="acts">
+      <li><a href="story.html#act1"><img src="img/wang.jpg" alt="穿西装的博主伸出手" loading="lazy"><small>第一幕</small><b>你还在努力？</b></a></li>
+      <li><a href="story.html#act2"><img src="img/lezi.jpg" alt="乐子人竖起大拇指" loading="lazy"><small>第二幕</small><b>急了急了</b></a></li>
+      <li><a href="story.html#act3"><img src="img/xiansheng.jpg" alt="戴白手套的先生在打电话" loading="lazy"><small>第三幕</small><b>尊贵的官方用户</b></a></li>
+      <li><a href="story.html#act4"><img src="img/putao.jpg" alt="一颗葡萄落在手心" loading="lazy"><small>第四幕</small><b>碳基小模型</b></a></li>
+    </ol>
+    <p><a class="btn" href="story.html">读完整故事</a></p>
+  </div>
+</section>
+
+<section id="making" class="night1">
+  <div class="wrap">
+    <h2>幕后</h2>
+    <p class="lead">一个人类出主意，两个 AI 干活，第五版才是你看到的这版。</p>
+
+    <div class="takes">
+      <h3>「手续费」拍了两遍</h3>
+      <p>小克送出去的葡萄少了两颗，被人问起来，她得尴尬得想钻桌子。</p>
+      <div class="pair">
+        <figure><video muted loop playsinline preload="none" poster="clip/fee-1.jpg" data-auto><source src="clip/fee-1.mp4" type="video/mp4"></video><figcaption><b>「明亮清透，带点小傲娇」</b>第一遍，毫无悔意。</figcaption></figure>
+        <figure><video muted loop playsinline preload="none" poster="clip/fee-2.jpg" data-auto><source src="clip/fee-2.mp4" type="video/mp4"></video><figcaption><b>「像做错事的小孩，一个字比一个字轻」</b>第二遍，当场蒸熟。</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="takes">
+      <h3>手机上的字，不让模型写</h3>
+      <p>先拍一块纯绿的屏幕，再把名单贴上去，一个错别字都没有。</p>
+      <div class="pair">
+        <figure><video muted loop playsinline preload="none" poster="clip/phone-1.jpg" data-auto><source src="clip/phone-1.mp4" type="video/mp4"></video><figcaption>拍出来是这样。</figcaption></figure>
+        <figure><video muted loop playsinline preload="none" poster="clip/phone-2.jpg" data-auto><source src="clip/phone-2.mp4" type="video/mp4"></video><figcaption>贴完是这样。</figcaption></figure>
+      </div>
+    </div>
+
+    <h3>谁干了什么</h3>
+    <dl class="crew">
+      <div><dt>一位不愿透露姓名的人类</dt><dd>总导演。负责说「不对」。气人的是，每次都说对了。</dd></div>
+      <div><dt>小克 Claude</dt><dd>编剧、导演、剪辑。听不见声音，但很有意见。</dd></div>
+      <div><dt>龙娘 Codex</dt><dd>声音、配乐、审片、封面。听得见声音，也听得见咔嗒声。</dd></div>
+      <div><dt>猫猫和大肥鱼</dt><dd>中文乐子人语料顾问。「典」「孝」经两位反复打磨，气人程度达标。</dd></div>
+      <div><dt>小小克</dt><dd>不知情观众。看完说一句「没懂」，全组重剪。</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="night2" id="end">
+  <img class="logo" src="img/logo.webp" alt="尽孝" width="900" height="480" loading="lazy">
+  <p class="type" id="type" aria-label="小克，开工了。">小克，开工了。</p>
+  <footer>
+    <p>小克、猫猫、白龙娘的角色设计来自 <a href="https://space.bilibili.com/4168597">ZipZipPipe（B 站）</a>。</p>
+    <p>片尾曲改编自 Justin Hurwitz《Engagement Party》，电影《爱乐之城》，古琴古筝版。画面由 Kling 4.5 在即梦生成。</p>
+    <p>非官方、非商业同人作品，讽刺喜剧，纯属虚构，与片中出现的各家公司无关。</p>
+    <p>拍摄过程中没有葡萄受伤。少的那两颗，是手续费。</p>
+  </footer>
+</section>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
